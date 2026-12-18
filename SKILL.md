@@ -94,8 +94,11 @@ batch_size: 20
 
 ## 六、维护文件
 
-- `references/rules.md` —— 码表体检清单 + R1–R12 完整定义
+- `references/codebook_default.md` —— A 套赛事报道 6 码 / B 套通用五框架 / 空白模板
+- `references/rules.md` —— 码表体检清单 + R1–R12 完整定义 + **规则来源对照**
 - `references/golden_set.md` —— 20 条金标准（12 陷阱 + 8 常规），每次改动后必跑
+- `references/samples_from_papers.md` —— 12 条来自论文的二级引用测试样本（含 2 条诱饵）
+- `references/corpus_guide.md` —— 语料获取指南（报纸/通讯社/社媒、台账字段、脱敏、四个常见坑）
 - `references/training_protocol.md` —— 迭代协议、五项指标、三道验收
 - `references/validation_cases.md` —— 触发用例（阳性/近邻/阴性）与两类异常输入
 - `CHANGELOG.md` —— 版本与指标留痕
