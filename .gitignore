@@ -1,0 +1,26 @@
+# —— 语料与运行产物：含第三方版权内容，禁止入库 ——
+corpus/
+samples/
+runs/
+*.raw.md
+*.local.md
+*.local.yaml
+~$*
+
+# 编码结果（含原文片段，按需本地保存）
+out/
+*.coded.csv
+*.coded.xlsx
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python / Node（如后续加脚本）
+__pycache__/
+*.pyc
+.venv/
+node_modules/
