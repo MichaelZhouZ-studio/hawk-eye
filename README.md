@@ -35,6 +35,20 @@
 [样本：item_id / source / date / text]
 ```
 
+## 部署说明（重要）
+
+**不要重复部署。** 本 skill 只部署一次即可，以下两个位置内容完全等价，任选其一：
+
+| 选择 | 位置 | git 分支 | 说明 |
+|---|---|---|---|
+| ✅ 推荐 | 仓库根目录（主干工作区） | `main` | 日常开发与部署都在这里 |
+| ✅ 等价 | `hawk-eye-提交版-20261219-1541` | `submission-1541` | 与 `main` 指向同一 commit，是已成功发布的快照 |
+
+- `main` 与 `submission-1541` 指向同一个 commit，**二选一，不要两个都装**（装两次等于同一个 skill 导入两遍）。
+- 目录 `hawk-eye-提交版-20261219-1534`（分支 `submission-1534`）是**第一个提交版的历史快照**，含早期测试样本表述，仅作留痕，**不要用于部署**。
+- 训练语料 `corpus/` 只留在本地、被 `.gitignore` 排除，不随任何分支进入部署包。
+- 需要改 skill 时，只改主干工作区（见根目录 `AGENT_交接说明.md`），改完同步一次即可。
+
 ## 输入与输出
 
 **输入**：① 编码表（`code_id`/`name`/`definition`/`include`/`exclude`/`priority` 六项）② 样本（`item_id` + `text`，可带 source/date）③ 选项（默认单篇报道、单选、双跑 2 次）
@@ -53,8 +67,10 @@
 .
 ├── SKILL.md                          # 技能主体（工作流、契约、输出格式）
 ├── CHANGELOG.md                      # 版本与指标留痕
+├── AGENT_交接说明.md                  # 给后续 agent 看：目录来历 + 训练/同步流程
 ├── LICENSE
 ├── README.md
+├── .gitignore                        # 排除 corpus/、runs/ 等本地语料与产物
 └── references/
     ├── codebook_default.md           # 两套默认码表 + 空白模板
     ├── rules.md                      # 码表体检清单 + R1–R12 判罚规则
